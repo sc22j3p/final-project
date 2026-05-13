@@ -1,0 +1,51 @@
+__pycache__/
+*.py[cod]
+
+# finetune_demo: generated & downloaded files
+finetune_demo/output
+finetune_demo/data
+finetune_demo/formatted_data
+ToolAlpaca/
+AdvertiseGen/
+*.gz
+*.idea
+.DS_Store
+
+# local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environments and caches
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# large datasets and generated training artifacts
+my data/
+旧训/
+记录/
+offload/
+checkpoint-*/
+checkpoint-oom-*/
+chatglm3-lora/
+chatglm3-lora-adapter/
+chatglm3-lora-continued/
+chatglm3-lora-final-*/
+chatglm3-lora-output/
+chatglm3-lora-train-*/
+keguan/model/
+
+# model weights and exported binaries
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
